@@ -79,10 +79,5 @@ Menu-driven system → For interactive CLI use
 🌐 Create a web-based or GUI version
 
 👨‍💻 Author
-Developed by Your Name
+Developed by Pavan Sai
 
-pgsql
-Copy
-Edit
-
-Do you want me to also **add sample screenshots of program output** (so your repo look
